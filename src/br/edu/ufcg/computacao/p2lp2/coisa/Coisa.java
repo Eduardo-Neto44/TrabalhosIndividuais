@@ -13,31 +13,31 @@ public class Coisa {
 	}
 
 	public static void registrarDescanso() {
-//		Descanso descanso = new Descanso();
-//		System.out.println(descanso.getStatusGeral());
-//		descanso.defineHorasDescanso(30);
-//		descanso.defineNumeroSemanas(1);
-//		System.out.println(descanso.getStatusGeral());
-//		descanso.defineHorasDescanso(26);
-//		descanso.defineNumeroSemanas(2);
-//		System.out.println(descanso.getStatusGeral());
-//		descanso.defineHorasDescanso(26);
-//		descanso.defineNumeroSemanas(1);
-//		System.out.println(descanso.getStatusGeral());
+		Descanso descanso = new Descanso();
+		System.out.println(descanso.getStatusGeral());
+		descanso.defineHorasDescanso(30);
+		descanso.defineNumeroSemanas(1);
+		System.out.println(descanso.getStatusGeral());
+		descanso.defineHorasDescanso(26);
+		descanso.defineNumeroSemanas(2);
+		System.out.println(descanso.getStatusGeral());
+		descanso.defineHorasDescanso(26);
+		descanso.defineNumeroSemanas(1);
+		System.out.println(descanso.getStatusGeral());
 	}
 
 	private static void registrarTempoOnline() {
-//		RegistroTempoOnline tempoLP2 = new RegistroTempoOnline("LP2", 30);
-//		tempoLP2.adicionaTempoOnline(10);
-//		System.out.println(tempoLP2.atingiuMetaTempoOnline());
-//		tempoLP2.adicionaTempoOnline(10);
-//		tempoLP2.adicionaTempoOnline(10);
-//		System.out.println(tempoLP2.atingiuMetaTempoOnline());
-//		tempoLP2.adicionaTempoOnline(2);
-//		System.out.println(tempoLP2.atingiuMetaTempoOnline());
-//		System.out.println(tempoLP2.toString());
-//		RegistroTempoOnline tempoP2 = new RegistroTempoOnline("P2");
-//		System.out.println(tempoP2.toString());
+		RegistroTempoOnline tempoLP2 = new RegistroTempoOnline("LP2", 30);
+		tempoLP2.adicionaTempoOnline(10);
+		System.out.println(tempoLP2.atingiuMetaTempoOnline());
+		tempoLP2.adicionaTempoOnline(10);
+		tempoLP2.adicionaTempoOnline(10);
+		System.out.println(tempoLP2.atingiuMetaTempoOnline());
+		tempoLP2.adicionaTempoOnline(2);
+		System.out.println(tempoLP2.atingiuMetaTempoOnline());
+		System.out.println(tempoLP2.toString());
+		RegistroTempoOnline tempoP2 = new RegistroTempoOnline("P2");
+		System.out.println(tempoP2.toString());
 	}
 
 	private static void controlarDisciplina() {

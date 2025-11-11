@@ -22,7 +22,7 @@ public class Descanso {
 		return numeroSemana;
 	}
 
-	public void defineNumeroSemana(int valor) {
+	public void defineNumeroSemanas(int valor) {
 		this.numeroSemana = valor;
 	}
 	public String getStatusGeral() {
