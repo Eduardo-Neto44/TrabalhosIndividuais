@@ -41,30 +41,30 @@ public class Coisa {
 	}
 
 	private static void controlarDisciplina() {
-//		Disciplina prog2 = new Disciplina("PROGRAMACAO 2");
-//		prog2.cadastraHoras(4);
-//		prog2.cadastraNota(1, 5.0);
-//		prog2.cadastraNota(2, 6.0);
-//		prog2.cadastraNota(3, 7.0);
-//		System.out.println(prog2.aprovado());
-//		prog2.cadastraNota(4, 10.0);
-//		System.out.println(prog2.aprovado());
-//		System.out.println(prog2.toString());
+		Disciplina prog2 = new Disciplina("PROGRAMACAO 2");
+		prog2.cadastraHoras(4);
+		prog2.cadastraNota(1, 5.0);
+		prog2.cadastraNota(2, 6.0);
+		prog2.cadastraNota(3, 7.0);
+		System.out.println(prog2.aprovado());
+		prog2.cadastraNota(4, 10.0);
+		System.out.println(prog2.aprovado());
+		System.out.println(prog2.toString());
 	}
 
 	private static void registrarResumos() {
-//		RegistroResumos meusResumos = new RegistroResumos(100); // 100 resumos
-//		meusResumos.adiciona("Classes", "Classes definem um tipo e a base de código para criação de objetos.");
-//		meusResumos.adiciona("Tipo", "Identifica a semântica (operações e significados) de um conjunto de dados.");
-//		String[] resumos = meusResumos.pegaResumos();
-//		for (int i = 0; i < meusResumos.conta(); i++) {
-//			System.out.println(resumos[i]);
-//		}
-//		System.out.println();
-//		System.out.println("Resumos: ");
-//		System.out.println(meusResumos.imprimeResumos());
-//		System.out.println(meusResumos.temResumo("Classes"));
-//		System.out.println(meusResumos.temResumo("Objetos"));
+		RegistroResumos meusResumos = new RegistroResumos(100); // 100 resumos
+		meusResumos.adiciona("Classes", "Classes definem um tipo e a base de código para criação de objetos.");
+		meusResumos.adiciona("Tipo", "Identifica a semântica (operações e significados) de um conjunto de dados.");
+		String[] resumos = meusResumos.pegaResumos();
+		for (int i = 0; i < meusResumos.conta(); i++) {
+			System.out.println(resumos[i]);
+		}
+		System.out.println();
+		System.out.println("Resumos: ");
+		System.out.println(meusResumos.imprimeResumos());
+		System.out.println(meusResumos.temResumo("Classes"));
+		System.out.println(meusResumos.temResumo("Objetos"));
 	}
 	
 }
